@@ -86,31 +86,31 @@ I design and ship end-to-end software across **full-stack web & mobile apps**, *
       <p><code>FastAPI</code> <code>React</code> <code>scikit-learn</code> <code>Docker</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ayushbackpsn/cad_project">Predictive Cloud Auto-Scaling</a></h4>
+      <h4><a href="https://github.com/ayushbackpsn/predictive-cloud-autoscaling">Predictive Cloud Auto-Scaling</a></h4>
       <p>ML workload forecasting coupled with CloudSim simulation, Flask analytics dashboard, and IEEE-formatted research paper.</p>
       <p><code>Python</code> <code>Flask</code> <code>CloudSim</code> <code>scikit-learn</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ayushbackpsn/AI-Driven-Adaptive-Virtual-Machine-Placement-for-Energy-Efficient-Cloud-Data-Centers">Adaptive VM Placement</a></h4>
+      <h4><a href="https://github.com/ayushbackpsn/adaptive-vm-placement">Adaptive VM Placement</a></h4>
       <p>Energy-efficient cloud data center VM placement evaluated on Azure traces with Java CloudSim and a FastAPI dashboard.</p>
       <p><code>Python</code> <code>Java</code> <code>FastAPI</code> <code>CloudSim</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ayushbackpsn/apkproject">Shoe Catalog App</a> &amp; <a href="https://github.com/ayushbackpsn/backendshoes">API</a></h4>
+      <h4><a href="https://github.com/ayushbackpsn/shoe-catalog-android">Shoe Catalog App</a> &amp; <a href="https://github.com/ayushbackpsn/shoe-catalog-api">API</a></h4>
       <p>Production-style Kotlin Android app + Node.js/Supabase backend that processes product photos and generates retailer PDF catalogs.</p>
       <p><code>Kotlin</code> <code>Node.js</code> <code>Express</code> <code>Supabase</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ayushbackpsn/ghostface">GhostTrace Aether</a></h4>
+      <h4><a href="https://github.com/ayushbackpsn/ghosttrace-aether">GhostTrace Aether</a></h4>
       <p>Interactive Streamlit dashboard demonstrating adaptive spatial RF intelligence for camera-free environmental change detection.</p>
       <p><code>Python</code> <code>Streamlit</code> <code>SciPy</code> <code>Plotly</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ayushbackpsn/hackapr">SwapX</a> &amp; <a href="https://github.com/ayushbackpsn/dsaproject">PathFinder Hub</a></h4>
+      <h4><a href="https://github.com/ayushbackpsn/swapx-peer-learning">SwapX</a> &amp; <a href="https://github.com/ayushbackpsn/pathfinder-hub">PathFinder Hub</a></h4>
       <p>Peer learning platform with Gemini AI assistant &amp; an interactive Dijkstra shortest-path route visualizer on Mapbox GL.</p>
       <p><code>React</code> <code>TypeScript</code> <code>Gemini API</code> <code>Mapbox</code></p>
     </td>
